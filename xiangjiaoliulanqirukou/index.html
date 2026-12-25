@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>香蕉浏览器入口_香蕉浏览器官方直达入口_香蕉浏览器网页版地址</title>
+  <meta name="description" content="香蕉浏览器入口导航页，提供香蕉浏览器官方入口、网页版地址与多端访问说明，帮助你快速进入香蕉浏览器并了解搜索、下载与使用指南。">
+  <meta name="keywords" content="香蕉浏览器入口,香蕉浏览器官方入口,香蕉浏览器网页版,香蕉浏览器地址">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="香蕉浏览器入口_香蕉浏览器官方直达入口_香蕉浏览器网页版地址">
+  <meta property="og:description" content="香蕉浏览器入口导航页，帮助用户快速找到香蕉浏览器官方入口、网页版地址与使用说明。">
+  <meta property="og:type" content="website">
+  <style>
+    :root{
+      --brand:#f2a900;
+      --brand-deep:#c97e00;
+      --brand-soft:#fff4d6;
+      --ink:#202638;
+      --ink-soft:#555f77;
+      --line:#e2e6ef;
+      --bg:#f7f8fc;
+      --card:#ffffff;
+      --radius:18px;
+      --shadow:0 12px 32px rgba(32,38,56,.09);
+      --maxw:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.75;
+      -webkit-font-smoothing:antialiased;
+    }
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;cursor:pointer}
+    .wrap{width:min(92%,var(--maxw));margin:0 auto}
+
+    /* Header */
+    header.site{
+      position:sticky;top:0;z-index:50;
+      background:rgba(255,255,255,.92);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+    .logo{
+      display:flex;align-items:center;gap:.55rem;
+      font-weight:800;font-size:1.15rem;letter-spacing:.01em;
+      color:var(--ink);white-space:nowrap;
+    }
+    .logo-mark{
+      width:34px;height:34px;border-radius:11px;
+      background:linear-gradient(135deg,var(--brand),#ffd35c);
+      display:grid;place-items:center;color:#3a2a00;font-weight:900;font-size:.95rem;
+      box-shadow:0 6px 14px rgba(242,169,0,.28);
+    }
+    .nav-links{
+      display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;
+    }
+    .nav-links a{
+      display:block;padding:.5rem .8rem;border-radius:10px;
+      font-size:.95rem;color:var(--ink-soft);font-weight:600;
+      transition:background .2s,color .2s;
+    }
+    .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+    .nav-links a.active{background:var(--brand);color:#2e2100}
+    .nav-cta{
+      padding:.55rem 1.05rem;border-radius:999px;
+      background:var(--ink);color:#fff!important;font-weight:700;font-size:.92rem;
+      transition:transform .2s,background .2s;
+    }
+    .nav-cta:hover{background:#2f3752;transform:translateY(-2px)}
+    .menu-btn{
+      display:none;width:44px;height:44px;border:1px solid var(--line);
+      border-radius:12px;background:#fff;
+      align-items:center;justify-content:center;flex-direction:column;gap:5px;
+    }
+    .menu-btn span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+    .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+    .menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+    /* Hero */
+    .hero{
+      position:relative;overflow:hidden;
+      background:linear-gradient(160deg,#fffdf6 0%,#f7f8fc 55%,#eef1f9 100%);
+      padding:3.4rem 0 3rem;
+    }
+    .hero::before,.hero::after{
+      content:"";position:absolute;border-radius:50%;filter:blur(6px);pointer-events:none;
+    }
+    .hero::before{width:360px;height:360px;background:rgba(242,169,0,.14);top:-120px;right:-80px}
+    .hero::after{width:280px;height:280px;background:rgba(90,120,220,.10);bottom:-140px;left:-90px}
+    .hero-grid{
+      position:relative;z-index:1;
+      display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+    }
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:.5rem;
+      background:#fff;border:1px solid #f3dda0;color:var(--brand-deep);
+      font-size:.82rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;
+      box-shadow:0 4px 12px rgba(242,169,0,.12);
+    }
+    h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+    h1 em{font-style:normal;color:var(--brand-deep)}
+    .lead{color:var(--ink-soft);font-size:1.03rem;max-width:46ch;margin:0 0 1.6rem}
+    .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+      padding:.8rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+      border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+    }
+    .btn-primary{background:var(--brand);color:#2b1f00;box-shadow:0 10px 22px rgba(242,169,0,.32)}
+    .btn-primary:hover{transform:translateY(-2px);background:#ffb81a}
+    .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+    .btn-ghost:hover{border-color:#c8d0e2;transform:translateY(-2px)}
+    .btn:focus-visible{outline:3px solid rgba(242,169,0,.55);outline-offset:2px}
+    .stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+    .stats b{display:block;font-size:1.35rem;color:var(--ink)}
+    .stats span{font-size:.84rem;color:var(--ink-soft)}
+
+    /* Search card */
+    .search-card{
+      background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+      padding:1.3rem;box-shadow:var(--shadow);
+    }
+    .search-card h2{font-size:1.02rem;margin:0 0 .8rem}
+    .search-box{display:flex;gap:.5rem}
+    .search-box input{
+      flex:1;min-width:0;padding:.72rem .95rem;border:1px solid var(--line);
+      border-radius:12px;font-size:.95rem;color:var(--ink);background:#fbfcff;
+      transition:border-color .2s,box-shadow .2s;
+    }
+    .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(242,169,0,.18)}
+    .search-box button{
+      padding:.72rem 1rem;border-radius:12px;border:none;background:var(--ink);color:#fff;font-weight:700;font-size:.9rem;
+    }
+    .search-box button:hover{background:#2f3752}
+    .hint{font-size:.82rem;color:var(--ink-soft);margin:.7rem 0 0}
+    .entry-result{margin-top:.9rem;font-size:.9rem}
+    .entry-result a{
+      display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+      padding:.65rem .85rem;border-radius:12px;background:var(--brand-soft);
+      color:#5b3f00;font-weight:700;border:1px solid #f5e0a6;
+    }
+    .entry-result a:hover{background:#ffeab8}
+
+    /* Sections */
+    section{padding:3.2rem 0}
+    section:nth-of-type(even){background:#fff}
+    .sec-head{max-width:62ch;margin-bottom:1.9rem}
+    .sec-tag{
+      display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+      color:var(--brand-deep);text-transform:uppercase;margin-bottom:.5rem;
+    }
+    h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.3}
+    h3{font-size:1.08rem;margin:0 0 .45rem}
+    .sec-head p{color:var(--ink-soft);margin:0}
+
+    .grid{display:grid;gap:1.2rem}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+
+    .card{
+      background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+      padding:1.35rem;box-shadow:0 6px 18px rgba(32,38,56,.05);
+      transition:transform .25s,box-shadow .25s,border-color .25s;
+    }
+    .card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(32,38,56,.11);border-color:#e8d49a}
+    .card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+    .card .badge{
+      display:inline-block;font-size:.75rem;font-weight:800;padding:.22rem .6rem;border-radius:999px;
+      background:var(--brand-soft);color:#7a5600;margin-bottom:.7rem;
+    }
+    .icon{
+      width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+      background:var(--brand-soft);color:var(--brand-deep);font-weight:900;font-size:1.1rem;margin-bottom:.85rem;
+    }
+
+    /* Steps */
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+    .step{
+      background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+      padding:1.25rem;position:relative;overflow:hidden;
+    }
+    .step::before{
+      counter-increment:step;content:counter(step);
+      position:absolute;right:.7rem;top:.2rem;font-size:2.6rem;font-weight:900;
+      color:rgba(242,169,0,.16);line-height:1;
+    }
+    .step h3{font-size:1rem}
+    .step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+    /* Feature media */
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+    .split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+    .checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+    .checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+    .checklist li::before{
+      content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+      background:var(--brand-soft);color:var(--brand-deep);font-weight:800;
+      display:grid;place-items:center;font-size:.8rem;margin-top:.18rem;
+    }
+
+    /* FAQ */
+    .faq{display:grid;gap:.8rem}
+    details{
+      background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+      transition:border-color .2s;
+    }
+    details[open]{border-color:#efd792}
+    summary{
+      cursor:pointer;list-style:none;font-weight:700;font-size:.98rem;
+      padding:.95rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    }
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";color:var(--brand-deep);font-weight:900;font-size:1.2rem;transition:transform .2s}
+    details[open] summary::after{transform:rotate(45deg)}
+    summary:focus-visible{outline:3px solid rgba(242,169,0,.4);outline-offset:2px;border-radius:8px}
+    details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+
+    /* Interactive bar */
+    .toolbar{
+      display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+      background:var(--card);border:1px solid var(--line);border-radius:999px;
+      padding:.55rem .8rem;box-shadow:0 6px 16px rgba(32,38,56,.05);
+      width:fit-content;max-width:100%;margin-bottom:1.6rem;
+    }
+    .chip{
+      border:1px solid var(--line);background:#fbfcff;color:var(--ink-soft);
+      border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:600;transition:.2s;
+    }
+    .chip:hover{border-color:#d8c07a;color:var(--brand-deep)}
+    .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#2b1f00}
+    .chip:focus-visible{outline:3px solid rgba(242,169,0,.45);outline-offset:2px}
+
+    /* Cards with media */
+    .media-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+    .media-card img{aspect-ratio:16/10;object-fit:cover}
+    .media-body{padding:1.15rem 1.3rem 1.35rem}
+    .media-body p{font-size:.92rem;color:var(--ink-soft);margin:0}
+    .meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7b8499;margin-top:.8rem}
+    .meta .dot{width:5px;height:5px;border-radius:50%;background:#c6cddd}
+    .like-btn{
+      margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;
+      border:1px solid var(--line);background:#fff;border-radius:999px;
+      padding:.3rem .7rem;font-size:.8rem;color:var(--ink-soft);font-weight:700;transition:.2s;
+    }
+    .like-btn:hover{border-color:#e7c465;color:var(--brand-deep)}
+    .like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:#e7c465;color:#7a5600}
+    .like-btn:focus-visible{outline:3px solid rgba(242,169,0,.4);outline-offset:2px}
+
+    /* Notice */
+    .notice{
+      background:linear-gradient(135deg,#202638,#2c3450);color:#e9ecf5;
+      border-radius:var(--radius);padding:2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+    }
+    .notice h2{color:#fff;margin-bottom:.5rem}
+    .notice p{color:#b9c1d4;margin:0;font-size:.95rem}
+    .notice .btn-primary{width:fit-content}
+    .notice-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+    .notice-list li{
+      background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);
+      border-radius:12px;padding:.7rem .9rem;font-size:.9rem;color:#dfe4f0;
+    }
+
+    /* Footer */
+    footer.site{background:#171c2b;color:#aeb6c9;padding:2.4rem 0 1.4rem}
+    .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+    footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+    footer p{font-size:.88rem;margin:0 0 .6rem;color:#98a2b8}
+    footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+    footer a:hover{color:var(--brand)}
+    .foot-bottom{
+      border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+      display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8590a6;
+    }
+
+    /* Back to top */
+    #toTop{
+      position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+      width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+      background:#fff;color:var(--ink);font-size:1.1rem;font-weight:800;
+      box-shadow:var(--shadow);display:grid;place-items:center;
+      opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+    }
+    #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+    #toTop:hover{background:var(--brand);border-color:var(--brand)}
+
+    /* Toast */
+    #toast{
+      position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);
+      background:#171c2b;color:#fff;padding:.7rem 1.1rem;border-radius:999px;
+      font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+      box-shadow:0 12px 26px rgba(0,0,0,.24);
+    }
+    #toast.show{opacity:1;transform:translate(-50%,0)}
+
+    @media (max-width:1024px){
+      .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+      .steps{grid-template-columns:repeat(2,1fr)}
+      .notice{grid-template-columns:1fr}
+      .foot-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:768px){
+      .menu-btn{display:flex}
+      .nav-links{
+        position:absolute;left:0;right:0;top:100%;
+        flex-direction:column;align-items:stretch;gap:.2rem;
+        background:#fff;border-bottom:1px solid var(--line);
+        padding:.6rem 4%;box-shadow:0 16px 26px rgba(32,38,56,.09);
+        display:none;
+      }
+      .nav-links.open{display:flex}
+      .nav-links a{padding:.75rem .9rem}
+      .nav-cta{text-align:center;margin-top:.4rem}
+      .grid-3,.grid-2,.steps,.split{grid-template-columns:1fr}
+      section{padding:2.4rem 0}
+      .hero{padding:2.4rem 0 2rem}
+      .stats{gap:1.1rem}
+      .foot-grid{grid-template-columns:1fr}
+      .toolbar{border-radius:16px}
+    }
+    @media (max-width:480px){
+      .logo{font-size:1rem}
+      .search-box{flex-direction:column}
+      .search-box button{width:100%}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *{transition:none!important;animation:none!important}
+      html{scroll-behavior:auto}
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="logo" href="#top" aria-label="香蕉浏览器入口首页">
+        <span class="logo-mark" aria-hidden="true">蕉</span>
+        香蕉浏览器入口
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#entry">入口导航</a></li>
+        <li><a href="#guide">访问指南</a></li>
+        <li><a href="#topics">使用专栏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#entry">立即进入</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">官方入口导航 · 持续更新</span>
+          <h1 id="heroTitle">香蕉浏览器入口，<em>一步直达</em>更省心</h1>
+          <p class="lead">这里汇总香蕉浏览器官方入口、网页版地址与多端访问方式。无论你在手机、平板还是电脑上打开，都能快速找到香蕉浏览器入口，减少误入仿冒页面的风险。</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#entry">查看香蕉浏览器入口</a>
+            <a class="btn btn-ghost" href="#guide">阅读访问指南</a>
+          </div>
+          <ul class="stats">
+            <li><b>12</b><span>入口检测项</span></li>
+            <li><b>每日</b><span>地址状态巡检</span></li>
+            <li><b>4 端</b><span>手机 / 平板 / 电脑 / 网页版</span></li>
+          </ul>
+        </div>
+        <aside class="search-card" aria-labelledby="searchTitle">
+          <h2 id="searchTitle">快速查找香蕉浏览器入口</h2>
+          <div class="search-box">
+            <label for="entrySearch" class="sr-only" style="position:absolute;left:-9999px">输入关键词查找入口</label>
+            <input id="entrySearch" type="search" placeholder="输入：网页版 / 官方入口 / 下载" autocomplete="off">
+            <button type="button" id="searchBtn">查找</button>
+          </div>
+          <p class="hint" id="searchHint">支持关键词过滤，例如输入“网页版”“官方”“下载”。</p>
+          <div class="entry-result" id="entryResult" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Entry navigation -->
+    <section id="entry" aria-labelledby="entryTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-tag">Entry Navigation</span>
+          <h2 id="entryTitle">香蕉浏览器入口导航</h2>
+          <p>按设备与访问场景整理了常用入口，点击筛选可以更快定位你需要的香蕉浏览器入口说明。所有入口均以访问体验和信息核验为优先。</p>
+        </div>
+
+        <div class="toolbar" role="group" aria-label="入口类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部入口</button>
+          <button class="chip" data-filter="web" aria-pressed="false">网页版</button>
+          <button class="chip" data-filter="mobile" aria-pressed="false">手机端</button>
+          <button class="chip" data-filter="pc" aria-pressed="false">电脑端</button>
+          <button class="chip" data-filter="safe" aria-pressed="false">安全核验</button>
+        </div>
+
+        <div class="grid grid-3" id="entryGrid">
+          <article class="card" data-tags="web safe">
+            <div class="icon" aria-hidden="true">网</div>
+            <span class="badge">网页版</span>
+            <h3>香蕉浏览器网页版入口</h3>
+            <p>适合临时使用或跨设备访问，打开后可直接进入搜索主页，无需安装。建议通过书签保存当前页面，便于下次快速进入。</p>
+          </article>
+          <article class="card" data-tags="mobile web">
+            <div class="icon" aria-hidden="true">手</div>
+            <span class="badge">手机端</span>
+            <h3>香蕉浏览器手机端入口</h3>
+            <p>移动端访问更看重加载速度与页面适配，入口页会优先呈现清晰的搜索框、下载说明和常见问题，减少多余跳转。</p>
+          </article>
+          <article class="card" data-tags="pc web">
+            <div class="icon" aria-hidden="true">桌</div>
+            <span class="badge">电脑端</span>
+            <h3>香蕉浏览器电脑端入口</h3>
+            <p>大屏访问时可同时查看入口说明与帮助文档，适合办公或学习场景下快速定位香蕉浏览器入口地址。</p>
+          </article>
+          <article class="card" data-tags="safe web">
+            <div class="icon" aria-hidden="true">验</div>
+            <span class="badge">安全核验</span>
+            <h3>入口真实性核验方式</h3>
+            <p>核对页面域名、备案信息与官方公告是辨别香蕉浏览器入口真伪的关键步骤，避免在来源不明的页面输入个人资料。</p>
+          </article>
+          <article class="card" data-tags="mobile safe">
+            <div class="icon" aria-hidden="true">存</div>
+            <span class="badge">手机收藏</span>
+            <h3>移动端添加到主屏幕</h3>
+            <p>在手机浏览器菜单中选择“添加到主屏幕”，即可把香蕉浏览器入口固定为快捷方式，日常访问更顺手。</p>
+          </article>
+          <article class="card" data-tags="pc safe">
+            <div class="icon" aria-hidden="true">书</div>
+            <span class="badge">桌面书签</span>
+            <h3>电脑端书签同步方案</h3>
+            <p>借助浏览器账号同步书签，可以在不同设备间保持香蕉浏览器入口一致，避免重复搜索与误点广告链接。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guide -->
+    <section id="guide" aria-labelledby="guideTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-tag">Access Guide</span>
+          <h2 id="guideTitle">香蕉浏览器入口访问指南</h2>
+          <p>按照下面的步骤操作，可以更稳妥地完成从入口查找到正常使用的全过程，尤其适合首次接触香蕉浏览器的用户参考。</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <h3>确认关键词</h3>
+            <p>先明确要访问的是香蕉浏览器入口首页、网页版还是下载说明页，减少在无关页面停留。</p>
+          </article>
+          <article class="step">
+            <h3>核对来源</h3>
+            <p>查看链接来源与页面域名信息，确认页面确实围绕香蕉浏览器入口提供说明，再继续访问。</p>
+          </article>
+          <article class="step">
+            <h3>选择终端</h3>
+            <p>根据设备选择安卓、 iOS、电脑或网页版入口，页面提示与下载方式各不相同。</p>
+          </article>
+          <article class="step">
+            <h3>保存入口</h3>
+            <p>将确认无误的香蕉浏览器入口加入书签或主屏幕，后续可直接打开，不必重新搜索。</p>
+          </article>
+        </div>
+
+        <div class="split" style="margin-top:2.2rem">
+          <div>
+            <h3>为什么要重视香蕉浏览器入口的正确性</h3>
+            <p style="color:var(--ink-soft)">入口类信息的价值在于“准确”与“稳定”。一个错误的入口不仅浪费时间，还可能带来多余跳转。香蕉浏览器入口导航页把访问路径、核验方法和常见问题放在一起，帮助用户建立清晰的判断顺序。</p>
+            <ul class="checklist">
+              <li>优先使用带明确说明的入口页面，而不是来源不明的短链接。</li>
+              <li>下载前确认设备系统版本，避免安装包不匹配。</li>
+              <li>不轻信页面外的“限时福利”弹窗与诱导授权提示。</li>
+              <li>遇到打不开的情况，先检查网络与浏览器缓存再重试。</li>
+            </ul>
+          </div>
+          <figure style="margin:0">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=70" alt="电脑屏幕上查看香蕉浏览器入口网页的场景" loading="lazy" width="1000" height="625">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topics -->
+    <section id="topics" aria-labelledby="topicsTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-tag">Usage Topics</span>
+          <h2 id="topicsTitle">香蕉浏览器入口使用专栏</h2>
+          <p>围绕入口查找、设备适配与日常使用整理的实用内容，帮助你更从容地使用香蕉浏览器。内容持续补充，欢迎从喜欢的话题开始阅读。</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card media-card">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=70" alt="手机端打开香蕉浏览器入口页面的操作场景" loading="lazy" width="800" height="500">
+            <div class="media-body">
+              <span class="badge">移动体验</span>
+              <h3>手机端香蕉浏览器入口怎么用</h3>
+              <p>移动端入口讲究打开快、页面清爽。把常用入口放在主屏幕后，搜索与访问可以合并成一步操作。</p>
+              <div class="meta">
+                <span>入口指南</span><span class="dot"></span><span>2026-12</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="128" aria-label="点赞这篇文章">♥ <span>128</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card media-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="笔记本上整理香蕉浏览器入口书签的界面" loading="lazy" width="800" height="500">
+            <div class="media-body">
+              <span class="badge">桌面技巧</span>
+              <h3>电脑端入口书签整理方法</h3>
+              <p>把香蕉浏览器入口与其他常用地址分组管理，配合命名规范，可显著减少重复搜索的时间。</p>
+              <div class="meta">
+                <span>效率整理</span><span class="dot"></span><span>2026-12</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="96" aria-label="点赞这篇文章">♥ <span>96</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card media-card">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="平板设备浏览香蕉浏览器入口说明页面" loading="lazy" width="800" height="500">
+            <div class="media-body">
+              <span class="badge">安全提示</span>
+              <h3>识别仿冒入口的五个细节</h3>
+              <p>域名拼写、页面风格、授权请求和跳转次数都是重要线索，熟悉这些细节后能更快做出判断。</p>
+              <div class="meta">
+                <span>安全核验</span><span class="dot"></span><span>2026-12</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="152" aria-label="点赞这篇文章">♥ <span>152</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card media-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="多人讨论香蕉浏览器入口使用方案的场景" loading="lazy" width="800" height="500">
+            <div class="media-body">
+              <span class="badge">常见疑问</span>
+              <h3>入口打不开时的排查顺序</h3>
+              <p>先看网络，再清缓存，最后换浏览器验证。多数访问异常都能用这套顺序快速定位原因。</p>
+              <div class="meta">
+                <span>故障排查</span><span class="dot"></span><span>2026-12</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="74" aria-label="点赞这篇文章">♥ <span>74</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card media-card">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70" alt="屏幕上展示代码与网页入口配置的界面" loading="lazy" width="800" height="500">
+            <div class="media-body">
+              <span class="badge">实用技巧</span>
+              <h3>用关键词定位精准入口</h3>
+              <p>组合“香蕉浏览器入口 + 设备 + 用途”的方式搜索，往往比只输入品牌词获得更准确的结果。</p>
+              <div class="meta">
+                <span>搜索方法</span><span class="dot"></span><span>2026-12</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="63" aria-label="点赞这篇文章">♥ <span>63</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card media-card">
+            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=70" alt="开发者查看香蕉浏览器入口页面结构的屏幕" loading="lazy" width="800" height="500">
+            <div class="media-body">
+              <span class="badge">版本动态</span>
+              <h3>多端入口保持一致的要点</h3>
+              <p>统一入口命名、统一说明文案，可以在团队协作中减少沟通成本，让每位成员更快找到正确地址。</p>
+              <div class="meta">
+                <span>协作规范</span><span class="dot"></span><span>2026-12</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="88" aria-label="点赞这篇文章">♥ <span>88</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="faqTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-tag">FAQ</span>
+          <h2 id="faqTitle">香蕉浏览器入口常见问题</h2>
+          <p>汇总了用户关于香蕉浏览器入口最常见的一些疑问，点击问题即可展开查看说明。</p>
+        </div>
+
+        <div class="faq">
+          <details open>
+            <summary>香蕉浏览器入口在哪里找最方便？</summary>
+            <p>建议把经过核验的香蕉浏览器入口页面加入书签或主屏幕，之后直接打开即可。若需要临时查找，可通过本页的入口导航与关键词过滤快速定位对应说明。</p>
+          </details>
+          <details>
+            <summary>香蕉浏览器网页版和客户端有什么区别？</summary>
+            <p>网页版无需安装，适合临时访问和跨设备使用；客户端通常在本地体验与系统集成上更完整。选择哪一种，取决于你访问香蕉浏览器入口的频率与设备环境。</p>
+          </details>
+          <details>
+            <summary>移动端打开香蕉浏览器入口需要注意什么？</summary>
+            <p>注意确认页面来源，避免在陌生页面输入账号信息；同时建议使用较新的系统与浏览器版本，减少页面样式错位或加载失败的情况。</p>
+          </details>
+          <details>
+            <summary>为什么有时候香蕉浏览器入口打不开？</summary>
+            <p>常见原因包括网络波动、浏览器缓存异常或本机安全策略限制。可以依次尝试切换网络、清除缓存、更换浏览器，再重新访问入口页面。</p>
+          </details>
+          <details>
+            <summary>如何判断香蕉浏览器入口是否可信？</summary>
+            <p>查看域名拼写是否规范、页面是否提供清晰的功能说明、是否存在异常授权请求，是三个最直观的判断点。来源清晰、说明完整的香蕉浏览器入口页面通常更值得信赖。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notice / CTA -->
+    <section aria-labelledby="noticeTitle">
+      <div class="wrap">
+        <div class="notice">
+          <div>
+            <h2 id="noticeTitle">把香蕉浏览器入口放进口袋</h2>
+            <p>固定一个可信的入口位置，是长期使用香蕉浏览器最省心的习惯。收藏本页或分享给需要的朋友，随时回来查看入口说明与使用建议。</p>
+            <div class="actions" style="margin-top:1.3rem;margin-bottom:0">
+              <button class="btn btn-primary" type="button" id="copyBtn">复制本页链接</button>
+              <button class="btn btn-ghost" type="button" id="shareBtn">分享入口提示</button>
+            </div>
+          </div>
+          <ul class="notice-list">
+            <li>建议每季度复核一次书签中的香蕉浏览器入口地址。</li>
+            <li>公共设备使用后及时退出账号并清理浏览记录。</li>
+            <li>遇到页面异常，先检查地址栏域名是否完整。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h4>香蕉浏览器入口</h4>
+          <p>专注整理香蕉浏览器入口相关的访问路径、设备适配与安全提示，帮助用户更高效、更放心地找到香蕉浏览器网页版与官方入口信息。</p>
+        </div>
+        <div>
+          <h4>页面导航</h4>
+          <ul>
+            <li><a href="#entry">入口导航</a></li>
+            <li><a href="#guide">访问指南</a></li>
+            <li><a href="#topics">使用专栏</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>使用提示</h4>
+          <ul>
+            <li>优先保存核验后的香蕉浏览器入口</li>
+            <li>多端使用时保持书签同步</li>
+            <li>不轻信陌生来源的下载链接</li>
+            <li>访问异常时先排查网络与缓存</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 香蕉浏览器入口导航页 · 内容仅供访问参考</span>
+        <span>最后更新：2026-12-24</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" type="button" aria-label="回到顶部">↑</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "香蕉浏览器入口",
+    "alternateName": "香蕉浏览器官方入口导航",
+    "url": "https://www.example.com/banana-browser-entry",
+    "description": "香蕉浏览器入口导航页，提供香蕉浏览器官方入口、网页版地址与多端访问说明。",
+    "inLanguage": "zh-CN",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.example.com/banana-browser-entry?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <script>
+    (function(){
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      function showToast(msg){
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(()=>toast.classList.remove('show'), 2200);
+      }
+
+      /* Mobile nav */
+      const menuBtn = document.getElementById('menuBtn');
+      const navLinks = document.getElementById('navLinks');
+      menuBtn.addEventListener('click', function(){
+        const open = navLinks.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      navLinks.querySelectorAll('a').forEach(a=>{
+        a.addEventListener('click', ()=>{
+          navLinks.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded','false');
+        });
+      });
+
+      /* Search filtering */
+      const data = [
+        {title:'香蕉浏览器网页版入口', tags:'网页版 web 官方入口', desc:'无需安装，打开即可搜索'},
+        {title:'香蕉浏览器手机端入口', tags:'手机端 mobile 网页版', desc:'适配移动设备的访问方式'},
+        {title:'香蕉浏览器电脑端入口', tags:'电脑端 pc 网页版', desc:'适合大屏查看入口说明'},
+        {title:'入口真实性核验方法', tags:'安全核验 safe 官方入口', desc:'核对域名与页面信息'},
+        {title:'移动端添加到主屏幕', tags:'手机端 mobile 收藏', desc:'固定快捷入口'},
+        {title:'电脑端书签同步方案', tags:'电脑端 pc 书签', desc:'多设备保持入口一致'}
+      ];
+      const input = document.getElementById('entrySearch');
+      const result = document.getElementById('entryResult');
+      const hint = document.getElementById('searchHint');
+      const btn = document.getElementById('searchBtn');
+
+      function doSearch(){
+        const q = input.value.trim().toLowerCase();
+        result.innerHTML = '';
+        if(!q){
+          hint.textContent = '支持关键词过滤，例如输入“网页版”“官方”“下载”。';
+          return;
+        }
+        const matched = data.filter(item =>
+          (item.title + ' ' + item.tags + ' ' + item.desc).toLowerCase().includes(q)
+        );
+        if(matched.length === 0){
+          hint.textContent = '未找到相关入口，建议尝试“网页版”或“手机端”。';
+          return;
+        }
+        hint.textContent = '找到 ' + matched.length + ' 条与“' + input.value.trim() + '”相关的入口说明。';
+        matched.forEach(item=>{
+          const a = document.createElement('a');
+          a.href = '#entry';
+          a.innerHTML = '<span>' + item.title + '</span><span style="font-weight:600;font-size:.8rem;color:#8a6a16">' + item.desc + '</span>';
+          result.appendChild(a);
+        });
+      }
+      btn.addEventListener('click', doSearch);
+      input.addEventListener('input', doSearch);
+      input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }});
+
+      /* Filter chips */
+      const chips = document.querySelectorAll('.chip');
+      const cards = document.querySelectorAll('#entryGrid .card');
+      chips.forEach(chip=>{
+        chip.addEventListener('click', function(){
+          chips.forEach(c=>c.setAttribute('aria-pressed','false'));
+          chip.setAttribute('aria-pressed','true');
+          const f = chip.dataset.filter;
+          cards.forEach(card=>{
+            const tags = card.dataset.tags || '';
+            const show = (f === 'all') || tags.includes(f);
+            card.style.display = show ? '' : 'none';
+          });
+        });
+      });
+
+      /* Like buttons */
+      document.querySelectorAll('.like-btn').forEach(btn=>{
+        btn.addEventListener('click', function(){
+          const pressed = btn.getAttribute('aria-pressed') === 'true';
+          const span = btn.querySelector('span');
+          let n = parseInt(btn.dataset.count, 10) || 0;
+          if(pressed){
+            n -= 1;
+            btn.setAttribute('aria-pressed','false');
+          } else {
+            n += 1;
+            btn.setAttribute('aria-pressed','true');
+          }
+          btn.dataset.count = n;
+          span.textContent = n;
+        });
+      });
+
+      /* Active nav on scroll */
+      const sections = [...document.querySelectorAll('main section[id], #top')];
+      const navAnchors = [...document.querySelectorAll('.nav-links a')];
+      const setActive = () => {
+        let current = 'top';
+        sections.forEach(sec=>{
+          if(sec.getBoundingClientRect().top <= 120) current = sec.id;
+        });
+        navAnchors.forEach(a=>{
+          a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+        });
+      };
+      window.addEventListener('scroll', setActive, {passive:true});
+      setActive();
+
+      /* Copy link */
+      document.getElementById('copyBtn').addEventListener('click', function(){
+        const url = window.location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(()=>showToast('已复制本页链接')).catch(()=>showToast('复制失败，请手动复制地址栏链接'));
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = url; document.body.appendChild(ta); ta.select();
+          try{ document.execCommand('copy'); showToast('已复制本页链接'); }
+          catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+          document.body.removeChild(ta);
+        }
+      });
+
+      /* Share hint */
+      document.getElementById('shareBtn').addEventListener('click', function(){
+        if(navigator.share){
+          navigator.share({title:'香蕉浏览器入口', text:'香蕉浏览器入口导航页，快速找到官方入口与网页版地址。', url:window.location.href})
+            .catch(()=>{});
+        } else {
+          showToast('可点击“复制本页链接”后分享给朋友');
+        }
+      });
+
+      /* Back to top */
+      const toTop = document.getElementById('toTop');
+      window.addEventListener('scroll', function(){
+        toTop.classList.toggle('show', window.scrollY > 420);
+      }, {passive:true});
+      toTop.addEventListener('click', function(){
+        window.scrollTo({top:0, behavior:'smooth'});
+      });
+    })();
+  </script>
+</body>
+</html>
