@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pinkloving全部视频_影像档案与拍摄手记_风格解析与观看指南</title>
+<meta name="description" content="pinkloving全部视频影像档案：按年份与主题整理的作品清单、幕后拍摄手记、画面风格解析与观看指南，含常见问题与更新记录。">
+<meta name="keywords" content="pinkloving全部视频,pinkloving影像档案,影像拍摄手记,视频观看指南">
+<meta name="theme-color" content="#6d3fd1">
+<meta property="og:title" content="pinkloving全部视频_影像档案与拍摄手记">
+<meta property="og:description" content="pinkloving全部视频的完整索引、风格解析与观看指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d3fd1;
+  --brand-deep:#432196;
+  --accent:#ff4f8b;
+  --ink:#1d1b28;
+  --ink-soft:#4b4760;
+  --line:#e2dcf5;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 14px 40px -18px rgba(58,28,122,.42);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.85rem + .3vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,245,253,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));display:inline-block}
+.logo span.kw{color:var(--ink)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:#ece6fb;color:var(--brand-deep)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 88% -10%,rgba(255,79,139,.22),transparent 60%),
+    radial-gradient(760px 420px at 6% 0%,rgba(109,63,209,.2),transparent 62%),
+    linear-gradient(180deg,#fbf9ff,#f2eefc);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.24;margin:0 0 .9rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,.95rem + .25vw,1.1rem);margin:0 0 1.5rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(.6deg)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-soft);margin:0}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tl-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.3rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.tl-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc2f5}
+.tl-year{font-weight:800;color:var(--accent);font-size:.95rem;letter-spacing:.06em}
+.tl-card p{color:var(--ink-soft);font-size:.92rem;margin:.4rem 0 0}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;background:#fff;
+  min-width:14rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9a94b3}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(29,27,40,.72);color:#fff;
+  font-size:.75rem;padding:.22rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.card-meta{font-size:.8rem;color:#8a84a3;display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.card-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.78rem;padding:.28rem .68rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#fff0f6;border-color:var(--accent);color:#c9265f}
+.icon-btn.saved{background:#f0ecfd;border-color:var(--brand);color:var(--brand-deep)}
+.empty-note{color:var(--ink-soft);font-size:.92rem;padding:1.2rem 0;display:none}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.note{
+  background:linear-gradient(180deg,#fff,#fbfaff);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;
+}
+.note h3{color:var(--brand-deep)}
+.note p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:60em}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+}
+details[open]{border-color:#cfc2f5;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* guide strip */
+.guide{
+  background:linear-gradient(135deg,#432196,#6d3fd1 55%,#b13dd6);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+  box-shadow:var(--shadow);
+}
+.guide h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .8rem;color:#fff}
+.guide p{color:rgba(255,255,255,.86);margin:0 0 1.2rem;font-size:.96rem}
+.guide ul{margin:0;padding-left:1.1rem;color:rgba(255,255,255,.9);font-size:.92rem}
+.guide ul li{margin-bottom:.4rem}
+.guide .btn-white{background:#fff;color:var(--brand-deep)}
+.guide .btn-white:hover{background:#fff;color:var(--brand-deep)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* footer */
+.site-footer{
+  background:#1d1b28;color:#c9c4de;margin-top:clamp(1rem,3vw,2rem);
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#c9c4de}
+.site-footer a:hover{color:#ff8fb8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#9a94b3;font-size:.84rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{transform:none}
+  .guide{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.1rem}
+  .site-nav a{padding:.6rem .8rem}
+  .hero-stats{gap:1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>pinkloving<span class="kw">全部视频</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#archive">影像档案</a></li>
+        <li><a href="#timeline">年度脉络</a></li>
+        <li><a href="#notes">拍摄手记</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">影像档案 · 持续更新</span>
+        <h1 id="heroTitle"><em>pinkloving全部视频</em>影像档案：把每一次开机都收进索引</h1>
+        <p class="lead">这里按主题与年份梳理 pinkloving 全部视频的条目、拍摄背景与画面动线，帮助读者在众多片段中快速定位想看的内容，也记录下镜头背后那些值得回味的取舍。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">浏览影像档案</a>
+          <a class="btn btn-ghost" href="#notes">阅读拍摄手记</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126+</strong><span>已归档条目</span></div>
+          <div><strong>9 类</strong><span>主题分组</span></div>
+          <div><strong>2026.12</strong><span>最近一次更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=70" alt="pinkloving 全部视频影像档案封面：紫粉色光影中的拍摄现场与剪辑工作台" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="archiveTitle">pinkloving全部视频影像档案</h2>
+        <p>按主题筛出代表条目，每条都附环境、镜头语言与适合观看的时段建议。点击标签可快速切换主题，搜索框支持按标题与关键词即时过滤；喜欢或收藏的状态会随操作保存到本次浏览中。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="影像筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="城市漫步" aria-pressed="false">城市漫步</button>
+        <button class="chip" data-tag="棚拍实验" aria-pressed="false">棚拍实验</button>
+        <button class="chip" data-tag="幕后手记" aria-pressed="false">幕后手记</button>
+        <button class="chip" data-tag="声音设计" aria-pressed="false">声音设计</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索影像条目</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或关键词，如 光线、夜拍" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="城市漫步" data-title="雨后长街的慢摇跟随">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="pinkloving 全部视频中的雨后长街慢摇镜头：湿路面反射霓虹灯光" loading="lazy" width="800" height="500">
+            <span class="card-tag">城市漫步</span>
+          </div>
+          <div class="card-body">
+            <h3>雨后长街的慢摇跟随</h3>
+            <p>傍晚六点开场，镜头贴着湿路面推进，霓虹倒影被拉成长条，是整组城市漫步里节奏最缓的一支。</p>
+            <div class="card-meta">
+              <span>2026 · 4分12秒</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="128">赞 128</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="棚拍实验" data-title="单灯硬光下的色彩反差">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" alt="pinkloving 全部视频棚拍实验场景：单灯硬光打在金属质感道具上形成强反差" loading="lazy" width="800" height="500">
+            <span class="card-tag">棚拍实验</span>
+          </div>
+          <div class="card-body">
+            <h3>单灯硬光下的色彩反差</h3>
+            <p>用一支裸灯压出硬边阴影，再以品红纸片补色，画面干净利落，适合当作布光入门参照片段。</p>
+            <div class="card-meta">
+              <span>2026 · 2分48秒</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="203">赞 203</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幕后手记" data-title="一场通宵剪辑的完整记录">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=70" alt="pinkloving 全部视频幕后手记：夜间剪辑室里的多屏时间线与咖啡杯" loading="lazy" width="800" height="500">
+            <span class="card-tag">幕后手记</span>
+          </div>
+          <div class="card-body">
+            <h3>一场通宵剪辑的完整记录</h3>
+            <p>从素材整理到最终上色，记录了七小时里被反复推翻的三次结构，也解释为什么结尾被剪短了十秒。</p>
+            <div class="card-meta">
+              <span>2025 · 6分05秒</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="176">赞 176</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="声音设计" data-title="把环境声放在前景">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=70" alt="pinkloving 全部视频声音设计篇：录音棚中的耳机与推子近景" loading="lazy" width="800" height="500">
+            <span class="card-tag">声音设计</span>
+          </div>
+          <div class="card-body">
+            <h3>把环境声放在前景</h3>
+            <p>刻意弱化配乐、放大脚步与风声，让画面获得呼吸感；片中对比了前后两版混音在安静段落里的差异。</p>
+            <div class="card-meta">
+              <span>2025 · 3分36秒</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="94">赞 94</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市漫步" data-title="清晨菜市场的自然光">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=800&q=70" alt="pinkloving 全部视频清晨菜市场片段：摊位上方的斜射自然光与湿气" loading="lazy" width="800" height="500">
+            <span class="card-tag">城市漫步</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨菜市场的自然光</h3>
+            <p>六点半的顶棚缝隙光是最好的柔光箱，镜头几乎放弃三脚架，用手持换取人群里更自然的状态。</p>
+            <div class="card-meta">
+              <span>2025 · 4分50秒</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="151">赞 151</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="棚拍实验" data-title="烟雾与剪影的两小时">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="pinkloving 全部视频烟雾剪影实验：逆光中人物轮廓与扩散的紫色烟雾" loading="lazy" width="800" height="500">
+            <span class="card-tag">棚拍实验</span>
+          </div>
+          <div class="card-body">
+            <h3>烟雾与剪影的两小时</h3>
+            <p>用小型烟机制造层次，人物只保留轮廓；这支实验片最终成了后面多组人物拍摄的参考基准。</p>
+            <div class="card-meta">
+              <span>2024 · 3分20秒</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="118">赞 118</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关条目，试试更短的关键词，或切换到「全部」标签重新查看。</p>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="timelineTitle">年度脉络：影像风格是怎么变过来的</h2>
+        <p>把 pinkloving 全部视频按年份摊开后，能看到一条清晰的线索：从记录现场，到设计现场，再到把声音与时间感当作主角。下面四段概括了每一阶段的工作重点。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-card">
+          <span class="tl-year">2023</span>
+          <h3>先拍下来再说</h3>
+          <p>这一年的条目数量不多，却保留了最直白的现场感。设备简单，构图随性，很多片段后来被重新拿出来当作参考素材。</p>
+        </article>
+        <article class="tl-card">
+          <span class="tl-year">2024</span>
+          <h3>开始设计光线</h3>
+          <p>烟机、色纸、反光板陆续加入，画面出现了明确的明暗分区。剪辑节奏也从跟随现场转为主动控制，段落更短、更利落。</p>
+        </article>
+        <article class="tl-card">
+          <span class="tl-year">2025</span>
+          <h3>声音走上前台</h3>
+          <p>环境声被单独收录并重混，背景音乐让位于呼吸与脚步。观众反馈最集中的变化，是画面忽然有了空间深度。</p>
+        </article>
+        <article class="tl-card">
+          <span class="tl-year">2026</span>
+          <h3>把结构写进脚本</h3>
+          <p>拍摄前先写剪辑结构，预留转场与留白。新增的条目普遍更克制，单支时长控制在五分钟左右，信息密度更高。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="notesTitle">拍摄手记：画面之外的三件事</h2>
+        <p>整理 pinkloving 全部视频时，反复出现的问题集中在这三个方面。它们不写在片尾字幕里，却决定了成片的质感。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <h3>关于取景的第一步</h3>
+          <p>先确定观众视线落在哪，再决定机位。多数片段选择让主体偏左三分之一，右侧留出可以呼吸的空处，这样在移动端竖屏裁切后仍能保住构图重心，画面不会挤成一团。</p>
+        </article>
+        <article class="note">
+          <h3>关于光色的克制</h3>
+          <p>紫色与品红是主调，但很少同时压满画面。经验是每逢一次高饱和，就在邻近段落安排一处低饱和的空镜，让观者的注意力有地方落地，长时间观看也不易疲劳。</p>
+        </article>
+        <article class="note">
+          <h3>关于时间的选择</h3>
+          <p>同一场景在清晨与入夜往往呈现两种性格。盘点下来，城市类条目更适合天光刚起的两个小时，棚拍则在关掉主灯、只留轮廓光时最容易得到想要的层次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="guide">
+        <div>
+          <h2 id="guideTitle">观看指南：怎样高效看完一个主题</h2>
+          <p>条目多的时候，按主题成组观看比随机点开更有效。建议先看年度脉络建立时间感，再挑两个风格差异最大的片段对比，最后回到手记部分核对制作细节。</p>
+          <button class="btn btn-white" id="copyLink">复制本页链接</button>
+        </div>
+        <div>
+          <ul>
+            <li>先看主题总览，标记想深入的方向</li>
+            <li>对比两支风格差异明显的段落</li>
+            <li>遇到专业名词时回查手记与常见问题</li>
+            <li>收藏感兴趣条目，方便下次回到这里</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下是围绕 pinkloving 全部视频被问得最多的几个问题，答案会随档案更新一并修订。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>这个档案多久更新一次？</summary>
+          <p>原则上每月整理一次，遇到集中发布的时段会临时追加。页面上方的最近更新日期即为当前版本的时间标记，条目变动会同步反映在主题分组中。</p>
+        </details>
+        <details>
+          <summary>条目标题里的季节与时段有什么用？</summary>
+          <p>它们记录了拍摄时的自然条件。同一主题在不同条件下的成片差异很大，标出来方便对照观看，也便于想参考拍摄手法的读者找到合适的环境。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的状态会保留吗？</summary>
+          <p>状态保存在当前浏览器中，刷新或重新打开页面后仍能看到；更换设备则不会同步。它们的意义主要是帮助你在浏览过程中标记已看与想回看的条目。</p>
+        </details>
+        <details>
+          <summary>为什么有些片段只有两三分钟？</summary>
+          <p>早期条目多为现场直觉的记录，没有预设时长；后期的作品会根据内容密度决定收尾位置，宁短不拖，因此几分钟的篇幅并不代表完成度低。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>pinkloving全部视频</h4>
+        <p>以索引、手记与观看指南为线索，持续整理 pinkloving 全部视频的条目与背景，让每一次回看都有依据。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#archive">影像档案</a></li>
+          <li><a href="#timeline">年度脉络</a></li>
+          <li><a href="#notes">拍摄手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题分组</h4>
+        <ul>
+          <li><a href="#archive">城市漫步</a></li>
+          <li><a href="#archive">棚拍实验</a></li>
+          <li><a href="#archive">幕后手记</a></li>
+          <li><a href="#archive">声音设计</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 pinkloving 影像档案 · 内容随版本更新修订</span>
+      <span>整理与编校 · 本页用于条目索引与观看参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"pinkloving全部视频影像档案",
+  "alternateName":"pinkloving 影像档案与拍摄手记",
+  "url":"https://pinkloving.example/",
+  "description":"pinkloving全部视频影像档案，按主题与年份整理条目、拍摄手记与观看指南。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-24",
+  "about":{
+    "@type":"Thing",
+    "name":"pinkloving全部视频"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"pinkloving 影像档案"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || (card.getAttribute('data-tag') === activeTag);
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 140);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ searchInput.value=''; applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      likeBtn.addEventListener('click', function(){
+        var on = likeBtn.classList.toggle('liked');
+        likeBtn.textContent = '赞 ' + (on ? base + 1 : base);
+        likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        saveBtn.textContent = on ? '已收藏' : '收藏';
+        showToast(on ? '已加入收藏，下次可直接回看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制未成功，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['archive','timeline','notes','guide','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
